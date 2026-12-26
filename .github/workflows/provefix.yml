@@ -14,3 +14,9 @@ jobs:
       issues: write
       pull-requests: write
     uses: DhavalXHub/provefix/.github/workflows/fix.yml@main
+    with:
+      # The label of a package tells which folder the issue is about.
+      folder: >-
+        ${{ contains(github.event.issue.labels.*.name, 'stamps') && 'packages/stamps'
+        || contains(github.event.issue.labels.*.name, 'routes') && 'packages/routes'
+        || contains(github.event.issue.labels.*.name, 'invoices') && 'packages/invoices' || '' }}

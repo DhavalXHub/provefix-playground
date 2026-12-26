@@ -8,3 +8,7 @@ updates:
     directory: /
     schedule: { interval: weekly }
     cooldown: { default-days: 7 }
+  - package-ecosystem: npm
+    directories: [/packages/stamps, /packages/routes, /packages/invoices]
+    schedule: { interval: weekly }
+    cooldown: { default-days: 7 }
