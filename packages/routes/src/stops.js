@@ -15,7 +15,7 @@ export function parseStop(line) {
  * @param {{ name: string }[]} stops
  */
 export function byName(stops) {
-  return stops.sort((a, b) => a.name.localeCompare(b.name));
+  return [...stops].sort((a, b) => a.name.localeCompare(b.name));
 }
 
 /**
