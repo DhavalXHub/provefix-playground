@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52009246696-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 24,
+  "title": "An invoice counts as overdue on its due date",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-26T21:12:57+00:00",
+  "seconds": 343.7,
+  "planted": true,
+  "tests": 4,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/34"
+ },
+ {
   "id": "provefix-playground-52008932974-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 23,
