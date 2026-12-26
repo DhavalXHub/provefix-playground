@@ -14,4 +14,6 @@ def retry_delays(attempts: int, first: float = 1.0, longest: float = 30.0) -> li
         delays.append(delay)
         if delay < longest:
             delay *= 2
+            if delay > longest:
+                delay = longest
     return delays
