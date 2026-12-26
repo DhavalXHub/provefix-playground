@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52000283082-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 3,
+  "title": "Wrong delivery date when an order is placed on a Saturday",
+  "status": "stopped",
+  "stop_reason": "could_not_reproduce",
+  "started_at": "2026-12-26T19:57:00+00:00",
+  "seconds": 160.2,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-52000282407-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 12,
