@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52011605377-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 5,
+  "title": "No discount for an order of exactly 10 parcels",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-26T21:33:14+00:00",
+  "seconds": 366.3,
+  "planted": true,
+  "tests": 33,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/36"
+ },
+ {
   "id": "provefix-playground-52009247109-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 10,
