@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52002664882-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 14,
+  "title": "Please add support for pounds and ounces",
+  "status": "stopped",
+  "stop_reason": "not_a_bug",
+  "started_at": "2026-12-26T20:17:08+00:00",
+  "seconds": 99.4,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-52001259057-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 4,
