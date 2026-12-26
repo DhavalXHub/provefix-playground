@@ -16,4 +16,4 @@ def split_evenly(total: int, parts: int) -> list[int]:
     if parts < 1:
         raise ValueError("parts must be at least 1")
     share = total // parts
-    return [share] * parts
+    return [share + 1 if i < total % parts else share for i in range(parts)]
