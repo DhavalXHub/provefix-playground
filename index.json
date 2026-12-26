@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52007938675-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 11,
+  "title": "retry_delays waits longer than the maximum",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-26T21:02:10+00:00",
+  "seconds": 513.8,
+  "planted": true,
+  "tests": 33,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/32"
+ },
+ {
   "id": "provefix-playground-52007937597-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 21,
