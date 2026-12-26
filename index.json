@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52008932974-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 23,
+  "title": "byName changes the order of my own list",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-26T21:10:23+00:00",
+  "seconds": 461.0,
+  "planted": true,
+  "tests": 4,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/33"
+ },
+ {
   "id": "provefix-playground-52007938675-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 11,
