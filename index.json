@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52004679326-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 22,
+  "title": "A stop with 0 parcels is read as a missing number",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-26T20:33:47+00:00",
+  "seconds": 442.3,
+  "planted": true,
+  "tests": 4,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/27"
+ },
+ {
   "id": "provefix-playground-52004679371-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 20,
