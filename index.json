@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-51998477190-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 8,
+  "title": "parse_weight does not accept 500g",
+  "status": "stopped",
+  "stop_reason": "broke_other_tests",
+  "started_at": "2026-12-26T19:41:46+00:00",
+  "seconds": 516.1,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-51998472406-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 5,
