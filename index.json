@@ -1,0 +1,15 @@
+[
+ {
+  "id": "provefix-playground-51997603872-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 2,
+  "title": "split_evenly loses a cent",
+  "status": "stopped",
+  "stop_reason": "budget_used",
+  "started_at": "2026-12-26T19:36:55+00:00",
+  "seconds": 0,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ }
+]
