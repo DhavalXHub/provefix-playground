@@ -16,7 +16,7 @@ function invoiceNumber(year, count) {
  * @param {string} today such as `2026-12-01`
  */
 function isOverdue(dueDate, today) {
-  return today >= dueDate;
+  return today > dueDate;
 }
 
 module.exports = { invoiceNumber, isOverdue };
