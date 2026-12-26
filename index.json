@@ -13,6 +13,19 @@
   "pull_request": ""
  },
  {
+  "id": "provefix-playground-52000282328-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 4,
+  "title": "parse_status fails when the carrier sends extra spaces",
+  "status": "stopped",
+  "stop_reason": "could_not_reproduce",
+  "started_at": "2026-12-26T19:57:00+00:00",
+  "seconds": 203.4,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-52000282407-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 12,
