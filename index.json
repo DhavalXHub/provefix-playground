@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52004679371-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 20,
+  "title": "sortedValues puts 100 before 20",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-26T20:33:37+00:00",
+  "seconds": 379.8,
+  "planted": true,
+  "tests": 7,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/26"
+ },
+ {
   "id": "provefix-playground-52003582202-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 6,
