@@ -2,11 +2,11 @@
 name = "parcelkit"
 version = "0.4.0"
 description = "Small helpers for shipping parcels: money, dates, weights, labels and order files."
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = []
 
 [dependency-groups]
-dev = ["pytest>=9.2.0"]
+dev = ["pytest>=9.2.0", "ruff>=0.15"]
 
 [build-system]
 requires = ["hatchling"]
@@ -14,3 +14,9 @@ build-backend = "hatchling.build"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

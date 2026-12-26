@@ -25,3 +25,4 @@ jobs:
           version: 0.14.0
           enable-cache: false
       - run: uv run --frozen --python 3.12 pytest -q
+      - run: uv run --frozen --python 3.12 ruff check .
