@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52000282407-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 12,
+  "title": "Labels are broken",
+  "status": "stopped",
+  "stop_reason": "unclear_report",
+  "started_at": "2026-12-26T19:56:42+00:00",
+  "seconds": 93.9,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-51998477190-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 8,
