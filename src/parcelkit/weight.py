@@ -5,7 +5,14 @@ GRAMS = {"g": 1, "kg": 1000}
 
 def parse_weight(text: str) -> int:
     """Return a weight in grams. The space before the unit is optional."""
-    number, unit = text.strip().lower().split()
+    try:
+        number, unit = text.strip().lower().split()
+    except ValueError:
+        import re
+        match = re.fullmatch(r"(\d+(?:\.\d*)?)([a-zA-Z]+)", text.strip().lower())
+        if not match:
+            raise ValueError(f"invalid weight format: {text}")
+        number, unit = match.groups()
     if unit not in GRAMS:
         raise ValueError(f"unknown unit: {unit}")
     return round(float(number) * GRAMS[unit])
