@@ -13,6 +13,19 @@
   "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/16"
  },
  {
+  "id": "provefix-playground-51998468603-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 2,
+  "title": "split_evenly loses a cent",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-26T19:41:18+00:00",
+  "seconds": 476.0,
+  "planted": true,
+  "tests": 33,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/17"
+ },
+ {
   "id": "provefix-playground-51997603872-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 2,
