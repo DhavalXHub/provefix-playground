@@ -13,6 +13,19 @@
   "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/34"
  },
  {
+  "id": "provefix-playground-52008933056-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 15,
+  "title": "format_cents drops the zero for small amounts",
+  "status": "stopped",
+  "stop_reason": "run_failed",
+  "started_at": "2026-12-26T21:10:29+00:00",
+  "seconds": 632.0,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-52008932974-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 23,
