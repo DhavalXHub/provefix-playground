@@ -1,0 +1,16 @@
+name: Provefix
+
+on:
+  issues:
+    types: [labeled]
+
+permissions: {}
+
+jobs:
+  provefix:
+    if: github.event.label.name == 'provefix'
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    uses: DhavalXHub/provefix/.github/workflows/fix.yml@main
