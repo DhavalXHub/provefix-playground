@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52003582202-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 6,
+  "title": "read_orders crashes when a customer name contains a comma",
+  "status": "stopped",
+  "stop_reason": "broke_other_tests",
+  "started_at": "2026-12-26T20:24:28+00:00",
+  "seconds": 437.6,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-52002664882-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 14,
