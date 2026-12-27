@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52036649100-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 13,
+  "title": "parcel_price charges for 2 kilos when a parcel weighs 1001 grams",
+  "status": "stopped",
+  "stop_reason": "not_a_bug",
+  "started_at": "2026-12-27T01:16:28+00:00",
+  "seconds": 274.7,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-52033794638-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 13,
