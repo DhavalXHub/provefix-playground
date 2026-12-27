@@ -1,5 +1,18 @@
 [
  {
+  "id": "provefix-playground-52130352118-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 10,
+  "title": "Shortened text is wider than the label",
+  "status": "proven",
+  "stop_reason": null,
+  "started_at": "2026-12-27T15:31:23+00:00",
+  "seconds": 744.1,
+  "planted": true,
+  "tests": 33,
+  "pull_request": "https://github.com/DhavalXHub/provefix-playground/pull/41"
+ },
+ {
   "id": "provefix-playground-52130352125-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 23,
