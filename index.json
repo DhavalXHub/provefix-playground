@@ -13,6 +13,19 @@
   "pull_request": ""
  },
  {
+  "id": "provefix-playground-52037792982-1",
+  "repository": "DhavalXHub/provefix-playground",
+  "issue": 39,
+  "title": "<img src=x onerror=alert(1)> split_evenly loses a cent",
+  "status": "stopped",
+  "stop_reason": "could_not_reproduce",
+  "started_at": "2026-12-27T01:26:57+00:00",
+  "seconds": 645.5,
+  "planted": true,
+  "tests": 0,
+  "pull_request": ""
+ },
+ {
   "id": "provefix-playground-52036649100-1",
   "repository": "DhavalXHub/provefix-playground",
   "issue": 13,
