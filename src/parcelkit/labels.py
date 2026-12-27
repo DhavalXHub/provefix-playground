@@ -9,7 +9,7 @@ def shorten(text: str, width: int) -> str:
         raise ValueError("width is too small")
     if len(text) <= width:
         return text
-    return text[:width].rstrip() + ELLIPSIS
+    return text[:width - len(ELLIPSIS)].rstrip() + ELLIPSIS
 
 
 def address_block(name: str, street: str, city: str, country: str = "") -> str:
