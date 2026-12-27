@@ -13,7 +13,7 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: DhavalXHub/provefix/.github/workflows/fix.yml@main
+    uses: DhavalXHub/provefix/.github/workflows/fix.yml@ce92870a7e4b81329cc779d166913d1dc57fea9e # v1.0.0
     with:
       site: https://dhavalxhub.github.io/provefix
       # The label of a package tells which folder the issue is about.
