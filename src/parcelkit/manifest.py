@@ -4,9 +4,9 @@
 class Manifest:
     """Parcels for one driver."""
 
-    def __init__(self, driver: str, parcels: list[str] = []) -> None:
+    def __init__(self, driver: str, parcels: list[str] | None = None) -> None:
         self.driver = driver
-        self.parcels = parcels
+        self.parcels = [] if parcels is None else parcels
 
     def load(self, parcel: str) -> None:
         if parcel in self.parcels:
