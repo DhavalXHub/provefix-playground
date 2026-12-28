@@ -16,7 +16,7 @@ FINAL = {Status.DELIVERED, Status.RETURNED}
 def parse_status(text: str) -> Status:
     """Read a carrier's status text. Upper and lower case do not matter."""
     try:
-        return Status(text.lower())
+        return Status(text.strip().lower())
     except ValueError:
         raise ValueError(f"unknown status: {text!r}") from None
 
