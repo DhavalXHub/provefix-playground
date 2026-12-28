@@ -17,6 +17,6 @@ def parcel_price(grams: int) -> int:
 def order_price(weights: list[int]) -> int:
     """Return the price of an order. Orders of 10 parcels or more get 15% off."""
     total = sum(parcel_price(grams) for grams in weights)
-    if len(weights) > BULK_FROM:
+    if len(weights) >= BULK_FROM:
         total -= total * BULK_DISCOUNT_PERCENT // 100
     return total
