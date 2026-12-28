@@ -6,7 +6,7 @@
  */
 export function parseStop(line) {
   const [name, parcels, bay] = line.split(";").map((part) => part.trim());
-  return { name, parcels: Number(parcels) || null, bay: bay === "yes" };
+  return { name, parcels: parcels === "" ? null : Number(parcels), bay: bay === "yes" };
 }
 
 /**
