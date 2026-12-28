@@ -9,9 +9,9 @@ def retry_delays(attempts: int, first: float = 1.0, longest: float = 30.0) -> li
     if attempts < 0:
         raise ValueError("attempts cannot be negative")
     delays = []
-    delay = first
+    delay = min(first, longest)
     for _ in range(attempts):
         delays.append(delay)
         if delay < longest:
-            delay *= 2
+            delay = min(delay * 2, longest)
     return delays
