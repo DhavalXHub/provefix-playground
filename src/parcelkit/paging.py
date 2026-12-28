@@ -7,7 +7,7 @@ def page_count(total: int, size: int) -> int:
     """Return how many pages are needed to show ``total`` items."""
     if size < 1:
         raise ValueError("size must be at least 1")
-    return total // size
+    return (total + size - 1) // size
 
 
 def page[T](items: Sequence[T], number: int, size: int) -> Sequence[T]:
